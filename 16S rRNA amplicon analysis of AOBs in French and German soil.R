@@ -1,6 +1,6 @@
 # =============================================================================
 # Project : 16S rRNA amplicon analysis - French and German agricultural soils
-# Author  : Richa [Your Last Name]
+# Author  : Rakshita
 # Date    : April 2026
 # Purpose : DADA2 pipeline for ASV generation, taxonomic classification,
 #           and export of abundance tables for downstream microbiome analysis
